@@ -11,6 +11,8 @@ The public site uses a vanilla JavaScript frontend with a Node.js backend. The H
 5. Run `npm.cmd install`, then `npm.cmd start` in PowerShell. If Node was just installed, restart VS Code first so its terminal has the updated `PATH`.
 6. Visit `http://127.0.0.1:8080/`.
 
+To run the visual site without configuring PostgreSQL yet, use `npm.cmd run preview` in PowerShell and visit `http://127.0.0.1:8081/`. This preview serves the frontend only; enquiry submission returns a clear backend-unavailable message and does not save visitor data.
+
 `SMTP_HOST` is intentionally not guessed: Zoho SMTP hostnames depend on the account data center. Use the exact hostname shown in your Zoho Mail settings. For Zoho SSL use port 465 with `SMTP_SECURE=true`; for STARTTLS use port 587 with `SMTP_SECURE=false`. Keep real credentials in `.env`; never commit or paste them into source control.
 
 ## Enquiry and notification workflow
