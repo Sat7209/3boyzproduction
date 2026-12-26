@@ -1,0 +1,21 @@
+{
+  "name": "3boyz-production",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "test:smtp": "node scripts/verify-zoho-smtp.mjs",
+    "test:smtp": "node scripts/test-zoho-smtp.mjs",
+    "retry:emails": "node scripts/retry-failed-notifications.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "nodemailer": "^11.3.0",
+    "pg": "^8.13.1"
+  }
+}
