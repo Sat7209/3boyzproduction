@@ -35,6 +35,7 @@ const contentTypes = new Map([
   [".ico", "image/x-icon"]
 ]);
 const publicFiles = new Set(["index.html", "styles.css", "app.js"]);
+const publicAssets = new Set(["assets/3boyz-production-logo.png"]);
 const rateLimitEntries = new Map();
 
 class HttpError extends Error {
@@ -214,7 +215,7 @@ export function createAppServer({ saveEnquiry, checkDatabase = async () => {} })
     }
 
     const fileName = decodedPath.slice(1);
-    if (decodedPath.includes("\\") || !publicFiles.has(fileName)) {
+    if (decodedPath.includes("\\") || (!publicFiles.has(fileName) && !publicAssets.has(fileName))) {
       response.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
       response.end("Not found");
       return;

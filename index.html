@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#f6f3ed">
   <meta name="description" content="Thoughtful wedding photography, films and event stories by 3Boyz Production, based in Jharkhand.">
   <title>3Boyz Production — Stories Worth Remembering</title>
+  <!-- BRAND LOGO: Replace assets/3boyz-production-logo.png to change the header/footer logo and favicon. -->
+  <link rel="icon" type="image/png" href="assets/3boyz-production-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,10 +16,9 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <!-- TODO: Replace the 3B text mark/name with the approved logo asset; update the matching footer brand too. -->
+    <!-- BRAND LOGO: Header logo; replace assets/3boyz-production-logo.png to update it. -->
     <a class="brand" href="#home" aria-label="3Boyz Production home">
-      <span class="brand-mark" aria-hidden="true">3B</span>
-      <span class="brand-name">3Boyz <span>Production</span></span>
+      <img class="brand-logo" src="assets/3boyz-production-logo.png" alt="3Boyz Production">
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
       <span></span><span></span>
@@ -218,7 +219,10 @@
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">3B</span><span class="brand-name">3Boyz <span>Production</span></span></a>
+    <!-- BRAND LOGO: Footer logo; keep this on the same asset as the header for consistent branding. -->
+    <a class="brand footer-brand" href="#home" aria-label="3Boyz Production home">
+      <img class="brand-logo footer-logo" src="assets/3boyz-production-logo.png" alt="3Boyz Production">
+    </a>
     <p>Thoughtful stories, beautifully told.<br>Based in Jharkhand, India.</p>
     <nav aria-label="Footer navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a></nav>
     <span class="copyright">© <span id="year"></span> 3Boyz Production</span>
