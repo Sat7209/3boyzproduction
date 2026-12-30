@@ -33,7 +33,7 @@ const server = createServer(async (request, response) => {
     return;
   }
 
-  const asset = files.get(request.url);
+  const asset = files.get(new URL(request.url, `http://${host}:${port}`).pathname);
   if (!asset) {
     response.writeHead(404);
     response.end("Not found");
