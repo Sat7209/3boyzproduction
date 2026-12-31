@@ -27,7 +27,9 @@ test("admin email uses the fixed sender and escapes submitted content", () => {
   assert.equal(message.from, smtp.from);
   assert.equal(message.to, "admin@example.test");
   assert.equal(message.replyTo, "visitor@example.test");
-  assert.match(message.subject, /Wedding/);
+  assert.equal(message.subject, "Lead from website - +91 98765 43210");
+  assert.match(message.text, /Phone: \+91 98765 43210/);
+  assert.match(message.text, /Email: visitor@example\.test/);
   assert.doesNotMatch(message.html, /<script>|<img/);
   assert.match(message.html, /&lt;script&gt;/);
 });
@@ -59,6 +61,8 @@ test("Zoho mailer sends only to the queued recipient with the configured sender"
   assert.equal(transportOptions.auth.pass, smtp.password);
   assert.equal(sentMessage.from, smtp.from);
   assert.equal(sentMessage.to, "customer@example.test");
+  assert.match(sentMessage.text, /Thank you for getting in touch with 3Boyz Production/);
+  assert.match(sentMessage.text, /Someone from our team will contact you soon/);
   assert.equal(sentMessage.disableFileAccess, true);
   assert.equal(sentMessage.disableUrlAccess, true);
   assert.equal(result.messageId, "zoho-message-id");

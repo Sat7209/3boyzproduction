@@ -42,7 +42,7 @@ export function buildNotificationMessage(delivery, fromAddress) {
       from: fromAddress,
       to: delivery.recipient_email,
       replyTo: delivery.email || undefined,
-      subject: `New website enquiry – ${delivery.event_type} – ${eventDate}`,
+      subject: `Lead from website - ${delivery.phone}`,
       text,
       html
     };
@@ -55,24 +55,24 @@ export function buildNotificationMessage(delivery, fromAddress) {
     const text = [
       `Hello ${name},`,
       "",
-      "Thanks for getting in touch with 3Boyz Production. We’ve received your enquiry:",
+      "Thank you for getting in touch with 3Boyz Production. We’ve received your enquiry.",
       `Event: ${eventType}`,
       `Date: ${eventDate}`,
       `Location: ${location}`,
       "",
-      "Our team will contact you to discuss the details.",
+      "Someone from our team will contact you soon to discuss the details.",
       "",
       "3Boyz Production"
     ].join("\n");
     const html = `
       <p>Hello ${escapeHtml(name)},</p>
-      <p>Thanks for getting in touch with 3Boyz Production. We’ve received your enquiry:</p>
+      <p>Thank you for getting in touch with 3Boyz Production. We’ve received your enquiry.</p>
       <ul>
         <li><strong>Event:</strong> ${escapeHtml(eventType)}</li>
         <li><strong>Date:</strong> ${escapeHtml(eventDate)}</li>
         <li><strong>Location:</strong> ${escapeHtml(location)}</li>
       </ul>
-      <p>Our team will contact you to discuss the details.</p>
+      <p>Someone from our team will contact you soon to discuss the details.</p>
       <p>3Boyz Production</p>
     `;
     return {
