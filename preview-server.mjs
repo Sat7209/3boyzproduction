@@ -11,7 +11,11 @@ const files = new Map([
   ["/index.html", ["index.html", "text/html; charset=utf-8"]],
   ["/styles.css", ["styles.css", "text/css; charset=utf-8"]],
   ["/app.js", ["app.js", "text/javascript; charset=utf-8"]],
-  ["/assets/3boyz-production-logo.png", ["assets/3boyz-production-logo.png", "image/png"]]
+  ["/assets/3boyz-production-logo.png", ["assets/3boyz-production-logo.png", "image/png"]],
+  ["/assets/hero-cover-1.jpeg", ["assets/hero-cover-1.jpeg", "image/jpeg"]],
+  ["/assets/hero-cover-2.jpeg", ["assets/hero-cover-2.jpeg", "image/jpeg"]],
+  ["/assets/hero-cover-3.jpeg", ["assets/hero-cover-3.jpeg", "image/jpeg"]],
+  ["/assets/hero-cover-4.jpeg", ["assets/hero-cover-4.jpeg", "image/jpeg"]]
 ]);
 
 const server = createServer(async (request, response) => {

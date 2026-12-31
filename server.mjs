@@ -35,7 +35,13 @@ const contentTypes = new Map([
   [".ico", "image/x-icon"]
 ]);
 const publicFiles = new Set(["index.html", "styles.css", "app.js"]);
-const publicAssets = new Set(["assets/3boyz-production-logo.png"]);
+const publicAssets = new Set([
+  "assets/3boyz-production-logo.png",
+  "assets/hero-cover-1.jpeg",
+  "assets/hero-cover-2.jpeg",
+  "assets/hero-cover-3.jpeg",
+  "assets/hero-cover-4.jpeg"
+]);
 const rateLimitEntries = new Map();
 
 class HttpError extends Error {

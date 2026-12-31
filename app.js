@@ -87,18 +87,23 @@ const heroSection = document.querySelector(".hero");
 const heroImage = heroSection.querySelector(".hero-image");
 const heroCount = heroSection.querySelector(".hero-count");
 const heroDots = [...heroSection.querySelectorAll("[data-hero-slide]")];
+// HERO PHOTO ORDER: Replace or reorder these original-quality image paths to update the homepage carousel.
 const heroSlides = [
   {
-    src: "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=2200&q=85",
-    alt: "A couple sharing a joyful moment on their wedding day"
+    src: "assets/hero-cover-1.jpeg",
+    alt: "Bride and groom beneath a floral wedding canopy as colorful smoke rises"
   },
   {
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=85",
-    alt: "Newlyweds celebrating beneath a canopy"
+    src: "assets/hero-cover-2.jpeg",
+    alt: "Bride standing beside a reflective pool at dusk"
   },
   {
-    src: "https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=2200&q=85",
-    alt: "A couple walking together in warm evening light"
+    src: "assets/hero-cover-3.jpeg",
+    alt: "Groom standing in a rocky river landscape"
+  },
+  {
+    src: "assets/hero-cover-4.jpeg",
+    alt: "Bride and groom holding hands in a rocky river"
   }
 ];
 let activeHeroSlide = 0;
