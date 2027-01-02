@@ -40,7 +40,7 @@ navigation.addEventListener("click", (event) => {
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
-const revealTargets = document.querySelectorAll(".section-wrap, .about-band, .contact-inner, .map-placeholder");
+const revealTargets = document.querySelectorAll(".section-wrap, .about-band, .contact-inner, .location-card");
 if (!prefersReducedMotion && "IntersectionObserver" in window) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
